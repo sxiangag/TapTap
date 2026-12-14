@@ -1,0 +1,21 @@
+# Local builds and release archives
+/.build/
+/dist/
+*.zip
+
+# Local ECDICT checkout and reproducible assets
+/ECDICT/
+/Resources/words.sqlite*
+/Resources/TapTap.icns
+
+# Local IDE settings, design drafts and system files
+/.idea/
+/generated_images/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
